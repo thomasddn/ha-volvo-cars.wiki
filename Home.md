@@ -20,6 +20,6 @@ That said, I know of two people with connections inside Volvo who are trying to 
 
 ### Development Focus and Timeline
 
-During this migration process, no new features will be developed for the current integration. My focus will be entirely on the core integration. However, I'll address bug fixes as long as they're not minor issues.
+During this migration process, no new features will be developed for the current integration. My focus will be entirely on the core integration. However, I'll address bug fixes as long as they're not minor issues. You can still report them, and they will be considered for the new integration.
 
 It's difficult to estimate a precise timeline — there's a lot to be done, including code refactoring, testing, and Home Assistant's review process. Expect it to take a few months before the integration appears in core. Yes, you read that right. 😉
