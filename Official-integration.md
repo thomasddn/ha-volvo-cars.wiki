@@ -25,6 +25,8 @@ You _can_ run both the core and HACS versions side by side. If you do, you **MUS
 
 The initial core integration release includes sensor entities only. More entity types will roll out in the coming weeks!
 
+### Entities
+
 |  | HACS | core |
 | - | ---- | ---- |
 | Binary sensors | ✅ | ⏳ |
@@ -32,8 +34,18 @@ The initial core integration release includes sensor entities only. More entity 
 | Device tracker | ✅ | ⏳ |
 | Images | ✅ | ⏳ |
 | Lock | ✅ | ⏳ |
-| Services | ✅ | ❓ |
 | Sensors | ✅ | ✅ |
+
+### Other
+
+|  | HACS | core |
+| - | ---- | ---- |
+| Options | ✅ | ❌ |
+| Services | ✅ | ❓ |
+
+No options will be provided — all unit conversions are handled natively by Home Assistant. Users who prefer UK MPG will need to create a template sensor.
+
+At this point, I'm not sure whether services will be added.
 
 ## Thank you!
 
