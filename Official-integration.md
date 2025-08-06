@@ -25,11 +25,15 @@ You _can_ run both the core and HACS versions side by side. If you do, you **MUS
 
 The initial core integration release includes sensor entities only. More entity types will roll out in the coming weeks!
 
+- ✅ Included
+- 🕵️‍♂️ Under review
+- ⏳ To do
+
 ### Entities
 
 |  | HACS | core |
 | - | ---- | ---- |
-| Binary sensors | ✅ | ⏳ |
+| Binary sensors | ✅ | 🕵️‍♂️ |
 | Buttons | ✅ | ⏳ |
 | Device tracker | ✅ | ⏳ |
 | Images | ✅ | ⏳ |
@@ -49,10 +53,12 @@ At this point, I'm not sure whether services will be added.
 
 ## Thank you!
 
-It's been a fun ride, and I want to thank _all_ of you — regular users, translators, bug reporters, idea pitchers, and especially the legends who moved a rock or two at Volvo HQ! And of course, everyone who dropped a thank-you, or a "works great!" — don't think it went unnoticed. 🙌
+It's been a fun ride so far, and I want to thank _all_ of you — regular users, translators, bug reporters, idea pitchers, and especially the legends who moved a rock or two at Volvo HQ! And of course, everyone who dropped a thank-you, or a "works great!" — don't think it went unnoticed. 🙌
 
 Special thanks to those who donated, you've helped keep this project fuelled! ❤️<br>
-Donations are still welcome as I continue to work on and maintain the core integration. I'm nowhere near that Volvo EX90 yet. Just saying, you never know — if some eccentric millionaire wants to donate one to help me "test" this integration more thoroughly... I won't say no. 😁
+Donations are still welcome as I'm nowhere near that Volvo EX90 yet. Just saying, you never know — if some eccentric millionaire wants to donate one to help me "test" this integration more thoroughly... I won't say no. 😁
+
+But hold your tears, this isn't the end. I'll continue working on and improving the official core integration!
 
 [![ko-fi sponsor][kofi-sponsor-shield]][kofi-sponsor]
 [![github sponsor][github-sponsor-shield]][github-sponsor]
