@@ -1,5 +1,8 @@
 As of **Home Assistant v2025.8.0** there is now an [official Volvo integration](https://www.home-assistant.io/integrations/volvo) — developed by yours truly! But don't jump ship just yet — read on.
 
+> [!IMPORTANT]
+> Not all entities are available yet, check roadmap below!
+
 ## What's changed?
 
 - 🔐 Now uses **OAuth**, an industry-standard authentication flow.
@@ -24,6 +27,10 @@ You _can_ run both the core and HACS versions side by side. If you do, you **MUS
 ## Feature comparison / roadmap
 
 The initial core integration release includes sensor entities only. More entity types will roll out in the coming weeks!
+
+Why not all entities at once? Home Assistant requests to make changes as small as possible, limiting it to a single platform at a time. Which I totally understand. It makes it easier to review changes and suggest improvements.
+
+Legend:
 
 - ✅ Included
 - 🕵️‍♂️ Under review
