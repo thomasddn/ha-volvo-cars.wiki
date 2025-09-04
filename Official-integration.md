@@ -1,7 +1,7 @@
 As of **Home Assistant v2025.8.0** there is now an [official Volvo integration](https://www.home-assistant.io/integrations/volvo) — developed by yours truly! But don't jump ship just yet — read on.
 
 > [!IMPORTANT]
-> Not all entities are available yet, check roadmap below!
+> Not all entities are available yet, **check roadmap below**!
 
 ## What's changed?
 
