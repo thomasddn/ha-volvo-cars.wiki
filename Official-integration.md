@@ -40,7 +40,7 @@ Legend:
 
 |  | HACS | core |
 | - | ---- | ---- |
-| Binary sensors | ✅ | 🕵️‍♂️ |
+| Binary sensors | ✅ | ✅ |
 | Buttons | ✅ | ⏳ |
 | Device tracker | ✅ | ⏳ |
 | Images | ✅ | ⏳ |
