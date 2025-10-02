@@ -42,7 +42,7 @@ Legend:
 | - | ---- | ---- |
 | Binary sensors | ✅ | ✅ |
 | Buttons | ✅ | 🕵️‍♂️ |
-| Device tracker | ✅ | ⏳ |
+| Device tracker | ✅ | 🕵️‍♂️ |
 | Images | ✅ | ⏳ |
 | Lock | ✅ | ⏳ |
 | Sensors | ✅ | ✅ |
