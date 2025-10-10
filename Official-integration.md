@@ -35,16 +35,18 @@ Legend:
 - ✅ Included
 - 🕵️‍♂️ Under review
 - ⏳ To do
+- ❌ Won't do
+- ❓ To be determined
 
 ### Entities
 
 |  | HACS | core |
 | - | ---- | ---- |
 | Binary sensors | ✅ | ✅ |
-| Buttons | ✅ | 🕵️‍♂️ |
-| Device tracker | ✅ | 🕵️‍♂️ |
+| Buttons | ✅ | ✅ |
+| Device tracker | ✅ | ✅ |
 | Images | ✅ | ⏳ |
-| Lock | ✅ | ⏳ |
+| Lock | ✅ | 🕵️‍♂️ |
 | Sensors | ✅ | ✅ |
 
 ### Other
