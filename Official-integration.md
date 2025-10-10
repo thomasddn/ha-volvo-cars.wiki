@@ -1,12 +1,12 @@
 As of **Home Assistant v2025.8.0** there is now an [official Volvo integration](https://www.home-assistant.io/integrations/volvo) — developed by yours truly! But don't jump ship just yet — read on.
 
 > [!IMPORTANT]
-> Not all entities are available yet, **check roadmap below**!
+> **Check roadmap below** for entity availability!
 
 ## What's changed?
 
 - 🔐 Now uses **OAuth**, an industry-standard authentication flow.
-- ⏱️ **Three update intervals** (soon four) are used to fetch data, prioritizing key info first. Check the official docs for details.
+- ⏱️ **Four update intervals** are used to fetch data, prioritizing key info first. Check the official docs for details.
 - 🔡 **Entity IDs are different**, so updating dashboards and automations will be necessary.
 
 ## What's still the same?
