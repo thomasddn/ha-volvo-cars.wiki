@@ -45,9 +45,11 @@ Legend:
 | Binary sensors | ✅ | ✅ |
 | Buttons | ✅ | ✅ |
 | Device tracker | ✅ | ✅ |
-| Images | ✅ | ⏳ |
-| Lock | ✅ | 🕵️‍♂️ |
+| Images | ✅ | ❌ |
+| Lock | ✅ | ✅ |
 | Sensors | ✅ | ✅ |
+
+Images will be added when HA introduces their [device database](https://discord.com/channels/330944238910963714/1346914401508392980/threads/1361754948949512203).
 
 ### Other
 
